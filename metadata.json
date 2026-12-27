@@ -1,0 +1,6 @@
+{
+  "name": "مخزني",
+  "description": "نظام احترافي متكامل لإدارة مخزون البضائع بشجرة منتجات ديناميكية مرنة، مزامنة فورية متعددة المستخدمين، تقارير Excel، ودعم العمل على الهاتف والكمبيوتر.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
